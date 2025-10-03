@@ -10,98 +10,107 @@
   </head>
   <body class="antialiased text-gray-800 bg-gray-50">
     <header
-  class="sticky top-0 z-40 bg-gradient-to-t from-white to-gray-200 shadow-sm"
->
-  <div class="w-full px-6">
-    <div class="flex items-center justify-between h-16">
-      <!-- Brand -->
-      <div class="flex items-center space-x-3">
-        <a href="#" class="flex items-center gap-2">
-          <!-- Simple logo using SVG -->
-          <!-- <svg
-            xmlns="http://www.w3.org/2000/svg"
-            class="h-8 w-8 text-indigo-600"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            stroke-width="1.5"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="M12 6v6l4 2"
-            />
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="M12 3v3"
-            />
-          </svg> -->
-          <span class="font-bold text-lg">Eleganz Shop</span>
-        </a>
-      </div>
+      class="sticky top-0 z-40 bg-gradient-to-t from-white to-gray-200 shadow-sm"
+    >
+      <div class="w-full px-6">
+        <div class="flex items-center justify-between h-16">
+          <!-- Brand -->
+          <div class="flex items-center space-x-3">
+            <a href="#" class="flex items-center gap-2">
+              <!-- Simple logo -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-8 w-8 text-indigo-600"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M3 12l4-4 8 8 4-4"
+                />
+                <circle
+                  cx="12"
+                  cy="12"
+                  r="10"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span class="font-bold text-lg">Eleganz Shop</span>
+            </a>
+          </div>
 
-      <!-- Desktop menu -->
-      <nav class="hidden md:flex space-x-6 items-center">
-        <a href="#home" class="hover:text-indigo-600">Home</a>
-        <a href="#products" class="hover:text-indigo-600">Products</a>
-        <a href="#reviews" class="hover:text-indigo-600">Reviews</a>
-        <a href="#contact" class="hover:text-indigo-600">Contact</a>
-        <a
-          href="#"
-          class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:scale-105 transform transition"
-          >Buy Now</a
-        >
-      </nav>
+          <!-- Desktop menu -->
+          <nav class="hidden md:flex space-x-6 items-center">
+            <a href="#home" class="hover:text-indigo-600">Home</a>
+            <a href="#products" class="hover:text-indigo-600">Products</a>
+            <a href="#reviews" class="hover:text-indigo-600">Reviews</a>
+            <a href="#contact" class="hover:text-indigo-600">Contact</a>
+            <a
+              href="#"
+              class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:scale-105 transform transition"
+              >Buy Now</a
+            >
+          </nav>
 
-      <!-- Mobile Menu -->
-      <div class="md:hidden">
-        <input id="menu-toggle" type="checkbox" class="peer hidden" />
-        <label
-          for="menu-toggle"
-          class="cursor-pointer p-2 inline-flex items-center justify-center rounded-md border border-gray-200"
-        >
-          <!-- hamburger icon -->
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            class="h-6 w-6"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
-        </label>
+          <!-- Mobile Menu -->
+          <div class="md:hidden">
+            <input id="menu-toggle" type="checkbox" class="peer hidden" />
+            <label
+              for="menu-toggle"
+              class="cursor-pointer p-2 inline-flex items-center justify-center rounded-md border border-gray-200"
+            >
+              <!-- hamburger icon -->
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </label>
 
-        <!-- Mobile Dropdown -->
-        <div
-          class="peer-checked:block hidden absolute right-4 mt-2 w-48 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5"
-        >
-          <div class="px-3 py-2 flex flex-col space-y-1">
-            <a href="#home" class="block px-2 py-1 hover:bg-gray-100 rounded"
-              >Home</a
+            <!-- Mobile Dropdown -->
+            <div
+              class="peer-checked:block hidden absolute right-4 mt-2 w-48 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5"
             >
-            <a href="#products" class="block px-2 py-1 hover:bg-gray-100 rounded"
-              >Products</a
-            >
-            <a href="#reviews" class="block px-2 py-1 hover:bg-gray-100 rounded"
-              >Reviews</a
-            >
-            <a href="#contact" class="block px-2 py-1 hover:bg-gray-100 rounded"
-              >Contact</a
-            >
+              <div class="px-3 py-2 flex flex-col space-y-1">
+                <a
+                  href="#home"
+                  class="block px-2 py-1 hover:bg-gray-100 rounded"
+                  >Home</a
+                >
+                <a
+                  href="#products"
+                  class="block px-2 py-1 hover:bg-gray-100 rounded"
+                  >Products</a
+                >
+                <a
+                  href="#reviews"
+                  class="block px-2 py-1 hover:bg-gray-100 rounded"
+                  >Reviews</a
+                >
+                <a
+                  href="#contact"
+                  class="block px-2 py-1 hover:bg-gray-100 rounded"
+                  >Contact</a
+                >
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-</header>
-
+    </header>
 
     <main class="" id="home">
       <section class="relative overflow-hidden">
@@ -136,9 +145,9 @@
           </div>
 
           <!-- Right Image Section -->
-          <div class="w-full md:w-1/2 mt-8 md:mt-0">
+          <div class="w-full md:w-1/2 mt-8 md:mt-2">
             <img
-              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80"
+              src="images/stylish.jpg"
               alt="Hero image"
               class="w-full rounded-2xl shadow-xl"
             />
@@ -154,21 +163,90 @@
         </div>
 
         <div class="mt-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Product 3 -->
+          <!-- Product 1 -->
           <article
             class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
           >
             <img
               class="w-full h-48 object-cover rounded-md"
-              src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=1000&q=80"
-              alt="Product 3"
+              src="images/mug.webp"
+              alt="Product 1"
             />
             <h4 class="mt-4 font-semibold">Ceramic Mug Set</h4>
             <p class="text-sm text-gray-500 mt-1">
               Set of 2 handcrafted mugs with matte finish.
             </p>
             <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$15</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="images/wireless-earbuds.jpg"
+              alt="Product 2"
+            />
+            <h4 class="mt-4 font-semibold">Wireless Earbuds</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Noise-isolating buds with long battery life.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
               <span class="font-bold">$25</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="images/Wooden Watch.webp"
+              alt="Product 3"
+            />
+            <h4 class="mt-4 font-semibold">Wooden Watch</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Eco-friendly wooden timepiece with leather strap.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$40</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="images/Backpack.jpg"
+              alt="Product 4"
+            />
+            <h4 class="mt-4 font-semibold">Backpack</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Durable backpack with organized compartments.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$20</span>
               <button
                 class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
               >
@@ -183,84 +261,15 @@
           >
             <img
               class="w-full h-48 object-cover rounded-md"
-              src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=80"
+              src="images/laptop.webp"
               alt="Product 5"
             />
-            <h4 class="mt-4 font-semibold">Wireless Earbuds</h4>
-            <p class="text-sm text-gray-500 mt-1">
-              Noise-isolating buds with long battery life.
-            </p>
-            <div class="mt-4 flex items-center justify-between">
-              <span class="font-bold">$99</span>
-              <button
-                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
-              >
-                Buy Now
-              </button>
-            </div>
-          </article>
-
-          <!-- Product 6 -->
-          <article
-            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
-          >
-            <img
-              class="w-full h-48 object-cover rounded-md"
-              src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1000&q=80"
-              alt="Product 6"
-            />
-            <h4 class="mt-4 font-semibold">Wooden Watch</h4>
-            <p class="text-sm text-gray-500 mt-1">
-              Eco-friendly wooden timepiece with leather strap.
-            </p>
-            <div class="mt-4 flex items-center justify-between">
-              <span class="font-bold">$59</span>
-              <button
-                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
-              >
-                Buy Now
-              </button>
-            </div>
-          </article>
-
-          <!-- Product 7 -->
-          <article
-            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
-          >
-            <img
-              class="w-full h-48 object-cover rounded-md"
-              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
-              alt="Product 7"
-            />
-            <h4 class="mt-4 font-semibold">Backpack</h4>
-            <p class="text-sm text-gray-500 mt-1">
-              Durable backpack with organized compartments.
-            </p>
-            <div class="mt-4 flex items-center justify-between">
-              <span class="font-bold">$69</span>
-              <button
-                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
-              >
-                Buy Now
-              </button>
-            </div>
-          </article>
-
-          <!-- Product 9 -->
-          <article
-            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
-          >
-            <img
-              class="w-full h-48 object-cover rounded-md"
-              src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1000&q=80"
-              alt="Product 9"
-            />
-            <h4 class="mt-4 font-semibold">Throw Pillow</h4>
+            <h4 class="mt-4 font-semibold"></h4>
             <p class="text-sm text-gray-500 mt-1">
               Soft decorative pillow to brighten your space.
             </p>
             <div class="mt-4 flex items-center justify-between">
-              <span class="font-bold">$29</span>
+              <span class="font-bold">$100</span>
               <button
                 class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
               >
@@ -281,11 +290,11 @@
               <div class="flex items-center gap-4">
                 <img
                   class="h-12 w-12 rounded-full object-cover"
-                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=60"
+                  src="images/Zara.webp"
                   alt="Avatar 1"
                 />
                 <div>
-                  <p class="font-semibold">Sara K.</p>
+                  <p class="font-semibold">Zara Khan</p>
                   <div
                     class="flex items-center text-yellow-500 mt-1"
                     aria-hidden
@@ -355,11 +364,11 @@
               <div class="flex items-center gap-4">
                 <img
                   class="h-12 w-12 rounded-full object-cover"
-                  src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=500&q=60"
+                  src="images/Araf.webp"
                   alt="Avatar 2"
                 />
                 <div>
-                  <p class="font-semibold">Rahil P.</p>
+                  <p class="font-semibold">Araf King</p>
                   <div class="flex items-center text-yellow-500 mt-1">
                     <!-- 5 stars -->
                     <svg
@@ -426,11 +435,11 @@
               <div class="flex items-center gap-4">
                 <img
                   class="h-12 w-12 rounded-full object-cover"
-                  src="https://images.unsplash.com/photo-1545996124-1b7a5d3b6f27?auto=format&fit=crop&w=500&q=60"
+                  src="images/rishat.webp"
                   alt="Avatar 3"
                 />
                 <div>
-                  <p class="font-semibold">Maya L.</p>
+                  <p class="font-semibold">Rishat Royal</p>
                   <div class="flex items-center text-yellow-500 mt-1">
                     <!-- 4 stars -->
                     <svg
@@ -517,9 +526,7 @@
           </div>
           <div class="rounded-2xl bg-indigo-50 p-8">
             <h4 class="text-xl font-semibold">Join our newsletter</h4>
-            <p class="mt-2 text-gray-600">
-              Get exclusive offers and updates.
-            </p>
+            <p class="mt-2 text-gray-600">Get exclusive offers and updates.</p>
             <form id="newsletter" class="mt-4 flex flex-col sm:flex-row gap-3">
               <input
                 type="email"
@@ -547,7 +554,7 @@
               <div>
                 <p class="font-semibold">Address</p>
                 <p class="text-gray-600">
-                  123 Market Street, Dhaka, Bangladesh
+                  123 Market Street, Chattogram, Bangladesh.
                 </p>
               </div>
               <div>

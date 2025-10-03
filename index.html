@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Eleganz Shop</title>
+    <!-- Tailwind CDN Link-->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="antialiased text-gray-800 bg-gray-50">
+    <header
+  class="sticky top-0 z-40 bg-gradient-to-t from-white to-gray-200 shadow-sm"
+>
+  <div class="w-full px-6">
+    <div class="flex items-center justify-between h-16">
+      <!-- Brand -->
+      <div class="flex items-center space-x-3">
+        <a href="#" class="flex items-center gap-2">
+          <!-- Simple logo using SVG -->
+          <!-- <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-8 w-8 text-indigo-600"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="1.5"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 6v6l4 2"
+            />
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M12 3v3"
+            />
+          </svg> -->
+          <span class="font-bold text-lg">Eleganz Shop</span>
+        </a>
+      </div>
+
+      <!-- Desktop menu -->
+      <nav class="hidden md:flex space-x-6 items-center">
+        <a href="#home" class="hover:text-indigo-600">Home</a>
+        <a href="#products" class="hover:text-indigo-600">Products</a>
+        <a href="#reviews" class="hover:text-indigo-600">Reviews</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+        <a
+          href="#"
+          class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:scale-105 transform transition"
+          >Buy Now</a
+        >
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div class="md:hidden">
+        <input id="menu-toggle" type="checkbox" class="peer hidden" />
+        <label
+          for="menu-toggle"
+          class="cursor-pointer p-2 inline-flex items-center justify-center rounded-md border border-gray-200"
+        >
+          <!-- hamburger icon -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            />
+          </svg>
+        </label>
+
+        <!-- Mobile Dropdown -->
+        <div
+          class="peer-checked:block hidden absolute right-4 mt-2 w-48 bg-white rounded-md shadow-lg ring-1 ring-black ring-opacity-5"
+        >
+          <div class="px-3 py-2 flex flex-col space-y-1">
+            <a href="#home" class="block px-2 py-1 hover:bg-gray-100 rounded"
+              >Home</a
+            >
+            <a href="#products" class="block px-2 py-1 hover:bg-gray-100 rounded"
+              >Products</a
+            >
+            <a href="#reviews" class="block px-2 py-1 hover:bg-gray-100 rounded"
+              >Reviews</a
+            >
+            <a href="#contact" class="block px-2 py-1 hover:bg-gray-100 rounded"
+              >Contact</a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+    <main class="" id="home">
+      <section class="relative overflow-hidden">
+        <input class="peer hidden" type="radio" name="slider" id="s1" checked />
+
+        <div
+          class="peer-checked:flex flex-col md:flex-row items-center justify-between gap-8 max-w-7xl mx-auto px-4 pt-6 md:pt-5 pb-12 md:pb-10"
+        >
+          <!-- Left Text Section -->
+          <div class="w-full md:w-1/2 text-center md:text-left">
+            <h1 class="text-3xl md:text-5xl font-extrabold leading-tight">
+              Stylish Products, Delivered Fast
+            </h1>
+            <p class="mt-4 text-gray-600">
+              Discover our curated selection of quality items. Modern design,
+              fair prices, and fast shipping.
+            </p>
+            <div
+              class="mt-6 flex flex-col sm:flex-row gap-3 justify-center md:justify-start"
+            >
+              <a
+                href="#products"
+                class="inline-block px-6 py-3 bg-indigo-600 text-white rounded-lg font-semibold hover:scale-105 transform transition"
+                >Shop Now</a
+              >
+              <a
+                href="#newsletter"
+                class="inline-block px-6 py-3 border border-indigo-600 text-indigo-600 rounded-lg hover:bg-indigo-50"
+                >Subscribe</a
+              >
+            </div>
+          </div>
+
+          <!-- Right Image Section -->
+          <div class="w-full md:w-1/2 mt-8 md:mt-0">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1200&q=80"
+              alt="Hero image"
+              class="w-full rounded-2xl shadow-xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section id="products" class="max-w-7xl mx-auto px-4 py-0">
+        <div class="flex items-center justify-between">
+          <h3 class="text-2xl font-bold">Popular Products</h3>
+          <a href="#" class="text-indigo-600 hover:underline">View all</a>
+        </div>
+
+        <div class="mt-0 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Product 3 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&fit=crop&w=1000&q=80"
+              alt="Product 3"
+            />
+            <h4 class="mt-4 font-semibold">Ceramic Mug Set</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Set of 2 handcrafted mugs with matte finish.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$25</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=80"
+              alt="Product 5"
+            />
+            <h4 class="mt-4 font-semibold">Wireless Earbuds</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Noise-isolating buds with long battery life.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$99</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=1000&q=80"
+              alt="Product 6"
+            />
+            <h4 class="mt-4 font-semibold">Wooden Watch</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Eco-friendly wooden timepiece with leather strap.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$59</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 7 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
+              alt="Product 7"
+            />
+            <h4 class="mt-4 font-semibold">Backpack</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Durable backpack with organized compartments.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$69</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+
+          <!-- Product 9 -->
+          <article
+            class="bg-white rounded-xl shadow-sm hover:shadow-lg transform hover:-translate-y-1 transition p-4"
+          >
+            <img
+              class="w-full h-48 object-cover rounded-md"
+              src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=1000&q=80"
+              alt="Product 9"
+            />
+            <h4 class="mt-4 font-semibold">Throw Pillow</h4>
+            <p class="text-sm text-gray-500 mt-1">
+              Soft decorative pillow to brighten your space.
+            </p>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="font-bold">$29</span>
+              <button
+                class="px-3 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+              >
+                Buy Now
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Reviews Section -->
+      <section id="reviews" class="bg-white mt-8">
+        <div class="max-w-7xl mx-auto px-4 py-5">
+          <h3 class="text-2xl font-bold">What our customers say</h3>
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Review 1 -->
+            <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+              <div class="flex items-center gap-4">
+                <img
+                  class="h-12 w-12 rounded-full object-cover"
+                  src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=500&q=60"
+                  alt="Avatar 1"
+                />
+                <div>
+                  <p class="font-semibold">Sara K.</p>
+                  <div
+                    class="flex items-center text-yellow-500 mt-1"
+                    aria-hidden
+                  >
+                    <!-- stars -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4 text-gray-300"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-4 text-gray-600">
+                "I love the quality and fast delivery. Packaging was
+                perfect—will buy again!"
+              </p>
+            </blockquote>
+
+            <!-- Review 2 -->
+            <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+              <div class="flex items-center gap-4">
+                <img
+                  class="h-12 w-12 rounded-full object-cover"
+                  src="https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=500&q=60"
+                  alt="Avatar 2"
+                />
+                <div>
+                  <p class="font-semibold">Rahil P.</p>
+                  <div class="flex items-center text-yellow-500 mt-1">
+                    <!-- 5 stars -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-4 text-gray-600">
+                "Great customer service and product quality. Highly
+                recommended!"
+              </p>
+            </blockquote>
+
+            <!-- Review 3 -->
+            <blockquote class="bg-gray-50 p-6 rounded-lg shadow-sm">
+              <div class="flex items-center gap-4">
+                <img
+                  class="h-12 w-12 rounded-full object-cover"
+                  src="https://images.unsplash.com/photo-1545996124-1b7a5d3b6f27?auto=format&fit=crop&w=500&q=60"
+                  alt="Avatar 3"
+                />
+                <div>
+                  <p class="font-semibold">Maya L.</p>
+                  <div class="flex items-center text-yellow-500 mt-1">
+                    <!-- 4 stars -->
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      class="h-4 w-4 text-gray-300"
+                      viewBox="0 0 20 20"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.118 3.44a1 1 0 00.95.69h3.62c.969 0 1.371 1.24.588 1.81l-2.93 2.13a1 1 0 00-.364 1.118l1.118 3.44c.3.921-.755 1.688-1.54 1.118l-2.93-2.13a1 1 0 00-1.176 0l-2.93 2.13c-.784.57-1.838-.197-1.539-1.118l1.118-3.44a1 1 0 00-.364-1.118L2.673 8.867c-.783-.57-.38-1.81.588-1.81h3.62a1 1 0 00.95-.69l1.118-3.44z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="mt-4 text-gray-600">
+                "Nice selection and easy checkout. Product matched the photos."
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="max-w-7xl mx-auto px-4 py-10">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h3 class="text-2xl font-bold">About Eleganz Shop</h3>
+            <p class="mt-4 text-gray-600">
+              We are a small team passionate about quality design and
+              sustainable products. Our mission is to bring thoughtfully made
+              goods to your doorstep.
+            </p>
+            <ul class="mt-4 space-y-2 text-gray-600">
+              <li>• Curated collections</li>
+              <li>• Fast &amp; reliable shipping</li>
+              <li>• Excellent customer support</li>
+            </ul>
+            <a
+              href="#contact"
+              class="mt-6 inline-block px-5 py-3 bg-indigo-600 text-white rounded-lg hover:scale-105"
+              >Contact Us</a
+            >
+          </div>
+          <div class="rounded-2xl bg-indigo-50 p-8">
+            <h4 class="text-xl font-semibold">Join our newsletter</h4>
+            <p class="mt-2 text-gray-600">
+              Get exclusive offers and updates.
+            </p>
+            <form id="newsletter" class="mt-4 flex flex-col sm:flex-row gap-3">
+              <input
+                type="email"
+                placeholder="Email address"
+                aria-label="Email address"
+                class="flex-1 px-4 py-3 rounded-lg border border-gray-200 focus:ring-2 focus:ring-indigo-200"
+              />
+              <button
+                class="px-4 py-3 bg-indigo-600 text-white rounded-lg hover:scale-105"
+              >
+                Subscribe
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 py-0">
+          <h3 class="text-2xl font-bold">Get in touch</h3>
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="space-y-4">
+              <p class="text-gray-600">Visit our office or drop us a line.</p>
+              <div>
+                <p class="font-semibold">Address</p>
+                <p class="text-gray-600">
+                  123 Market Street, Dhaka, Bangladesh
+                </p>
+              </div>
+              <div>
+                <p class="font-semibold">Email</p>
+                <p class="text-gray-600">eleganzshop123@gmail.com</p>
+              </div>
+              <div>
+                <p class="font-semibold">Phone</p>
+                <p class="text-gray-600">+880 17 123456789</p>
+              </div>
+            </div>
+
+            <form class="bg-white p-6 rounded-lg shadow-sm space-y-4">
+              <div>
+                <label class="block text-sm font-medium">Name</label>
+                <input
+                  type="text"
+                  class="mt-1 block w-full rounded-md border border-gray-200 px-3 py-2"
+                  placeholder="Your name"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium">Email</label>
+                <input
+                  type="email"
+                  class="mt-1 block w-full rounded-md border border-gray-200 px-3 py-2"
+                  placeholder="name@example.com"
+                />
+              </div>
+              <div>
+                <label class="block text-sm font-medium">Message</label>
+                <textarea
+                  rows="4"
+                  class="mt-1 block w-full rounded-md border border-gray-200 px-3 py-2"
+                  placeholder="How can we help?"
+                ></textarea>
+              </div>
+              <div class="text-right">
+                <button
+                  class="px-4 py-2 bg-indigo-600 text-white rounded hover:scale-105"
+                >
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-white border-t mt-2">
+      <div
+        class="max-w-7xl mx-auto px-4 py-3 flex flex-col md:flex-row items-center justify-between gap-4"
+      >
+        <p class="text-sm text-gray-500">
+          © 2025 Eleganz Shop. All rights reserved.
+        </p>
+        <div class="flex items-center gap-6">
+          <nav class="flex gap-4">
+            <a href="#home" class="text-gray-600 hover:text-indigo-600">Home</a>
+            <a href="#about" class="text-gray-600 hover:text-indigo-600"
+              >About</a
+            >
+            <a href="#contact" class="text-gray-600 hover:text-indigo-600"
+              >Contact</a
+            >
+          </nav>
+          <div class="flex gap-3">
+            <!-- social icons (svg) -->
+            <a href="#" aria-label="Twitter" class="hover:text-indigo-600">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M8 19c11 0 17-9.2 17-17v-.8A12.1 12.1 0 0027 0c-.8.4-1.7.7-2.6.9A4.4 4.4 0 0026 0a8.8 8.8 0 01-2.8 1.1A4.4 4.4 0 0018.6 0c-2.5 0-4.6 2.1-4.6 4.6 0 .4 0 .8.1 1.2A12.5 12.5 0 013 1.5a4.6 4.6 0 001.4 6.1 4.4 4.4 0 01-2.1-.6v.1c0 2.2 1.6 4 3.6 4.5a4.4 4.4 0 01-2 .1 4.6 4.6 0 004.3 3.2A8.9 8.9 0 010 18.6a12.5 12.5 0 006.8 2"
+                />
+              </svg>
+            </a>
+            <a href="#" aria-label="Facebook" class="hover:text-indigo-600">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-5 w-5"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+              >
+                <path
+                  d="M22 12c0-5.5-4.5-10-10-10S2 6.5 2 12c0 4.9 3.5 8.9 8 9.8V14.7h-2.4v-2.7H10V9.8c0-2.3 1.4-3.6 3.5-3.6 1 0 1.9.1 2.1.1v2.3h-1.2c-1 0-1.3.6-1.3 1.2v1.6h2.5l-.4 2.7H14V21.8c4.5-.9 8-4.9 8-9.8z"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
